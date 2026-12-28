@@ -9,26 +9,26 @@
     <meta name="description" content="Discover weird, rare, and unique vending machines across Japan. From hot ramen to rhinoceros beetles - find them all with JidouNavi.">
     <meta name="keywords" content="japan vending machines, weird vending machines, japanese vending machines, vending machine map, jidohanbaiki">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://jidou-navi.app/">
+    <link rel="canonical" href="https://jidou-navi.vercel.app/">
 
     <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://jidou-navi.app/">
-    <link rel="alternate" hreflang="es" href="https://jidou-navi.app/es">
-    <link rel="alternate" hreflang="x-default" href="https://jidou-navi.app/">
+    <link rel="alternate" hreflang="en" href="https://jidou-navi.vercel.app/">
+    <link rel="alternate" hreflang="es" href="https://jidou-navi.vercel.app/es">
+    <link rel="alternate" hreflang="x-default" href="https://jidou-navi.vercel.app/">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jidou-navi.app/">
+    <meta property="og:url" content="https://jidou-navi.vercel.app/">
     <meta property="og:site_name" content="JidouNavi">
     <meta property="og:title" content="JidouNavi - Japan's Vending Machine Discovery App">
     <meta property="og:description" content="The Pokemon Go for vending machines. Find weird, rare, and unique vending machines across Japan.">
-    <meta property="og:image" content="https://jidou-navi.app/assets/og-pin.jpg">
+    <meta property="og:image" content="https://jidou-navi.vercel.app/assets/og-pin.jpg">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JidouNavi - Japan's Vending Machine Discovery App">
     <meta name="twitter:description" content="The Pokemon Go for vending machines. Find weird, rare, and unique vending machines across Japan.">
-    <meta name="twitter:image" content="https://jidou-navi.app/assets/og-pin.jpg">
+    <meta name="twitter:image" content="https://jidou-navi.vercel.app/assets/og-pin.jpg">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -37,16 +37,16 @@
         "@type": "SoftwareApplication",
         "name": "JidouNavi",
         "description": "Discover weird, rare, and unique vending machines across Japan. From hot ramen to rhinoceros beetles - find them all with JidouNavi.",
-        "url": "https://jidou-navi.app/",
+        "url": "https://jidou-navi.vercel.app/",
         "applicationCategory": "TravelApplication",
-        "operatingSystem": "iOS, Android",
+        "operatingSystem": "Android",
         "installUrl": "https://play.google.com/store/apps/details?id=com.jidounavi.app",
         "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
         },
-        "image": "https://jidou-navi.app/assets/og-pin.jpg"
+        "image": "https://jidou-navi.vercel.app/assets/og-pin.jpg"
     }
     </script>
 
@@ -56,12 +56,12 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-pin.png">
 
     <!-- Theme -->
-    <meta name="theme-color" content="#FF6B6B">
+    <meta name="theme-color" content="#CC3434">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Inter:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet">
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8K1G9JRPH"></script>
@@ -73,67 +73,80 @@
     </script>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-    <!-- Language Switcher -->
-    <a href="/es" class="lang-switcher" aria-label="Cambiar a español">ES</a>
+    <header class="bar">
+        <div class="wrap">
+            <a class="brand" href="/"><img class="px" src="/assets/pin.png" width="48" height="48" alt="">JidouNavi</a>
+            <a class="lang" href="/es" lang="es" hreflang="es" aria-label="ES, cambiar a español">ES</a>
+        </div>
+    </header>
 
-    <!-- Hero Section -->
-    <main class="main-fullscreen">
-        <section class="hero-centered">
-            <!-- Phone Screenshots (left on desktop) -->
-            <div class="screenshots">
-                <div class="phone-mockup">
-                    <img src="/assets/zoom-medium.png" alt="JidouNavi map view" class="screenshot">
+    <main>
+        <section class="front">
+            <div class="wrap">
+                <div>
+                    <h1>The vending machine map we needed</h1>
+                    <p class="hook">You just landed in Japan and thought “where are the weird vending machines I saw on TikTok?”</p>
+                    <p>You've probably walked past 50 already. Now you can actually find them.</p>
+                    <a class="store" href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener"><img src="/assets/v2/google-play-en.png" width="564" height="168" alt="Get it on Google Play"></a>
+                    <p class="ios">On Android. iOS TBD.</p>
                 </div>
-                <div class="phone-mockup featured">
-                    <img src="/assets/machine-details.png" alt="JidouNavi machine detail" class="screenshot">
+                <div class="case" role="group" aria-label="Vending machine: press an item and it drops">
+                <div class="glass">
+                    <button type="button" class="item"><img class="px" src="/assets/v2/eats.png" alt=""><span>Eats</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/gachapon.png" alt=""><span>Gachapon</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/weird.png" alt=""><span>Weird</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/retro.png" alt=""><span>Retro</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/local-gems.png" alt=""><span>Local Gems</span></button>
+                    <button type="button" class="item" data-any aria-label="?, random"><img class="px" src="/assets/v2/bottle-green.png" alt=""><span>?</span></button>
                 </div>
-                <div class="phone-mockup">
-                    <img src="/assets/profile.png" alt="JidouNavi profile" class="screenshot">
+                <div class="panel">
+                    <div class="led" aria-live="polite" lang="ja">自販機</div>
+                    <div class="coin"></div>
+                    <div class="tray" aria-hidden="true"></div>
+                </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Content (right on desktop) -->
-            <div class="hero-content">
-                <!-- Brand -->
-                <div class="brand">
-                    <img src="/assets/pin.png" alt="JidouNavi" class="brand-icon">
-                    <span class="brand-name">JidouNavi</span>
-                </div>
+        <section class="band map">
+            <div class="wrap">
+                <div class="words"><h2>Hunt the weird ones</h2><p>Filter by category: Gachapon, Retro, Local Gems, Weird Finds, and more. Find the bizarre stuff tourists never see.</p></div>
+                <div class="crop"><div class="phone" style="margin:0 auto"><img fetchpriority="low" decoding="async" src="/assets/v2/en-map.webp" width="600" height="1333" alt="The map, with the machines around Akihabara"></div></div>
+            </div>
+        </section>
 
-                <!-- Hook -->
-                <h1 class="hero-hook">
-                    You just landed in Japan and thought <em>"where are the weird <span class="highlight">vending machines</span> I saw on TikTok?"</em>
-                </h1>
+        <section class="band check">
+            <div class="wrap">
+                <div class="words"><h2>Check in &amp; collect</h2><p>Get within 200 m of a machine, check in, earn XP. Unlock badges for your discoveries. Climb the weekly leaderboard.</p></div>
+                <div class="crop duo"><div class="phone"><img fetchpriority="low" decoding="async" src="/assets/v2/en-checkin.webp" width="600" height="1333" alt="A machine just checked in, with a new badge"></div><div class="phone"><img fetchpriority="low" decoding="async" src="/assets/v2/en-passport.webp" width="600" height="1333" alt="The passport, with the machines already visited"></div></div>
+            </div>
+        </section>
 
-                <!-- After phones copy -->
-                <p class="hero-subtext">
-                    You've probably walked past 50 already. Now you can actually find them.
-                </p>
-
-                <!-- CTA Section -->
-                <div id="cta-section" class="cta-section">
-                    <!-- Static fallback; replaced by renderCTA() when JS runs -->
-                    <a href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener">Get JidouNavi on Google Play</a>
-                </div>
-
-                <!-- Footer Links -->
-                <p class="maker-note">Made with ❤️ in Tokyo by Leandro &amp; Matias. Two friends who just wanted to see cool vending machines.</p>
-                <nav class="footer-links-inline">
-                    <a href="/privacy.html">Privacy</a>
-                    <a href="/terms.html">Terms</a>
-                    <a href="mailto:jidou.navi@gmail.com">Contact</a>
-                </nav>
+        <section class="band add">
+            <div class="wrap">
+                <div class="words"><h2>Found something new? Add it to the map</h2><p>Other users verify it's still there. Outdated machines get flagged. The data stays fresh.</p></div>
+                <div class="crop"><div class="phone" style="margin:0 auto"><img fetchpriority="low" decoding="async" src="/assets/v2/en-add.webp" width="600" height="1333" alt="Placing a new machine on the map"></div></div>
             </div>
         </section>
     </main>
 
-    <!-- Supabase Client -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <footer class="foot">
+        <div class="wrap">
+            <div>
+                <h2>Real machines.<br>Real locations.</h2>
+                <a class="store" href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener"><img src="/assets/v2/google-play-en.png" width="564" height="168" alt="Get it on Google Play"></a>
+            </div>
+            <div>
+                <p>Made with ❤️ in Tokyo by Leandro &amp; Matias. Two friends who just wanted to see cool vending machines.</p>
+                <p>Available in English and Spanish.</p>
+                <nav class="links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:jidou.navi@gmail.com">Contact</a></nav>
+            </div>
+        </div>
+    </footer>
 
-    <!-- App Logic -->
-    <script src="script.js"></script>
+    <script src="/home.js"></script>
 </body>
 </html>

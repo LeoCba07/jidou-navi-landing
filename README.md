@@ -1,20 +1,23 @@
 # JidouNavi Landing Page
 
-Landing page for [JidouNavi](https://jidou-navi.app) — launched July 2026 with the Android app live on Google Play.
+Landing page for [JidouNavi](https://jidou-navi.vercel.app) — launched July 2026 with the Android app live on Google Play.
 
 ## Stack
 
 - **Frontend:** Plain HTML/CSS/JS (no build step)
 - **Backend:** Supabase (waitlist table + edge functions for emails)
 - **Hosting:** Vercel (auto-deploy on push to `main`)
-- **Domain:** jidou-navi.app
+- **Domain:** jidou-navi.vercel.app (free; jidou-navi.app expires on 28 January 2027 and is not renewed)
 
 ## Structure
 
 ```
-index.html          Main landing page (English)
+index.html          Home (English)
 es/                 Spanish version (index, privacy, terms, delete-account, unsubscribe)
-privacy.html        Privacy policy
+home.css, home.js   Look of the two home pages, and the items that drop into the tray
+assets/v2/          Pictures of the home pages (app pictures per language)
+styles.css          Look of the legal pages
+privacy.html        Privacy policy (Play Store requirement)
 terms.html          Terms of service
 delete-account.html Account deletion instructions (Play Store requirement)
 unsubscribe.html    Email unsubscribe page
@@ -23,26 +26,16 @@ supabase/           Migrations + edge functions (welcome, launch, unsubscribe em
 LAUNCH_PLAN.md      Launch checklist (complete) + post-launch notes
 ```
 
-## Launch State
-
-Configured in `script.js` (and mirrored in `es/script.js`):
-
-```js
-const CONFIG = {
-    launchState: 'android-live', // 'pre-launch' | 'android-live' | 'both-live'
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.jidounavi.app',
-    appStoreUrl: '',             // Add when iOS ships
-    ...
-};
-```
-
-When iOS launches: set `launchState: 'both-live'`, add `appStoreUrl`, update both `script.js` files, push.
+Good to know:
+- Text changes go into both `index.html` and `es/index.html`.
+- Files in `assets` are cached for a year: give a changed picture a new name.
+- The waitlist form is gone (December 2026): the app is out on Android, iOS is to be decided. `assets/icon.png` stays for the emails.
 
 ## Emails
 
 Supabase edge functions in `supabase/functions/`:
 
-- `send-welcome-email` — sent on waitlist signup
+- `send-welcome-email` — was sent on waitlist signup (no form uses it now)
 - `send-launch-email` — launch announcement (EN/ES, double-send-proof via `launch_email_sent` flag; already sent)
 - `unsubscribe` — handles unsubscribe links
 
@@ -58,7 +51,7 @@ npx serve .
 
 ## Deployment
 
-Push to `main` → Vercel auto-deploys to https://jidou-navi.app.
+Push to `main` → Vercel auto-deploys to https://jidou-navi.vercel.app.
 
 ## License
 

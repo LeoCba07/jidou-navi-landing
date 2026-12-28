@@ -9,26 +9,26 @@
     <meta name="description" content="Descubre máquinas expendedoras raras y únicas en todo Japón. Desde ramen caliente hasta escarabajos rinoceronte: encuéntralas todas con JidouNavi.">
     <meta name="keywords" content="máquinas expendedoras japón, máquinas expendedoras raras, vending machines japón, máquinas expendedoras japonesas, mapa máquinas expendedoras, jidohanbaiki">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://jidou-navi.app/es">
+    <link rel="canonical" href="https://jidou-navi.vercel.app/es">
 
     <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://jidou-navi.app/">
-    <link rel="alternate" hreflang="es" href="https://jidou-navi.app/es">
-    <link rel="alternate" hreflang="x-default" href="https://jidou-navi.app/">
+    <link rel="alternate" hreflang="en" href="https://jidou-navi.vercel.app/">
+    <link rel="alternate" hreflang="es" href="https://jidou-navi.vercel.app/es">
+    <link rel="alternate" hreflang="x-default" href="https://jidou-navi.vercel.app/">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jidou-navi.app/es">
+    <meta property="og:url" content="https://jidou-navi.vercel.app/es">
     <meta property="og:site_name" content="JidouNavi">
     <meta property="og:title" content="JidouNavi - La App para Descubrir Máquinas Expendedoras en Japón">
     <meta property="og:description" content="El Pokémon Go de las máquinas expendedoras. Encuentra máquinas expendedoras raras y únicas en todo Japón.">
-    <meta property="og:image" content="https://jidou-navi.app/assets/og-pin.jpg">
+    <meta property="og:image" content="https://jidou-navi.vercel.app/assets/og-pin.jpg">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="JidouNavi - La App para Descubrir Máquinas Expendedoras en Japón">
     <meta name="twitter:description" content="El Pokémon Go de las máquinas expendedoras. Encuentra máquinas expendedoras raras y únicas en todo Japón.">
-    <meta name="twitter:image" content="https://jidou-navi.app/assets/og-pin.jpg">
+    <meta name="twitter:image" content="https://jidou-navi.vercel.app/assets/og-pin.jpg">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -37,16 +37,16 @@
         "@type": "SoftwareApplication",
         "name": "JidouNavi",
         "description": "Descubre máquinas expendedoras raras y únicas en todo Japón. Desde ramen caliente hasta escarabajos rinoceronte: encuéntralas todas con JidouNavi.",
-        "url": "https://jidou-navi.app/es",
+        "url": "https://jidou-navi.vercel.app/es",
         "applicationCategory": "TravelApplication",
-        "operatingSystem": "iOS, Android",
+        "operatingSystem": "Android",
         "installUrl": "https://play.google.com/store/apps/details?id=com.jidounavi.app",
         "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD"
         },
-        "image": "https://jidou-navi.app/assets/og-pin.jpg"
+        "image": "https://jidou-navi.vercel.app/assets/og-pin.jpg"
     }
     </script>
 
@@ -56,12 +56,12 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-pin.png">
 
     <!-- Theme -->
-    <meta name="theme-color" content="#FF6B6B">
+    <meta name="theme-color" content="#CC3434">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Inter:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet">
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8K1G9JRPH"></script>
@@ -73,67 +73,80 @@
     </script>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/home.css">
 </head>
 <body>
-    <!-- Language Switcher -->
-    <a href="/" class="lang-switcher" aria-label="Switch to English">EN</a>
+    <header class="bar">
+        <div class="wrap">
+            <a class="brand" href="/es"><img class="px" src="/assets/pin.png" width="48" height="48" alt="">JidouNavi</a>
+            <a class="lang" href="/" lang="en" hreflang="en" aria-label="EN, switch to English">EN</a>
+        </div>
+    </header>
 
-    <!-- Hero Section -->
-    <main class="main-fullscreen">
-        <section class="hero-centered">
-            <!-- Phone Screenshots (left on desktop) -->
-            <div class="screenshots">
-                <div class="phone-mockup">
-                    <img src="/assets/zoom-medium.png" alt="JidouNavi vista del mapa" class="screenshot">
+    <main>
+        <section class="front">
+            <div class="wrap">
+                <div>
+                    <h1>El mapa de máquinas que faltaba</h1>
+                    <p class="hook">Acabas de llegar a Japón y pensaste “¿dónde están las máquinas expendedoras raras que vi en TikTok?”</p>
+                    <p>Probablemente ya pasaste por 50. Ahora puedes encontrarlas de verdad.</p>
+                    <a class="store" href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener"><img src="/assets/v2/google-play-es.png" width="646" height="192" alt="Disponible en Google Play"></a>
+                    <p class="ios">En Android. iOS por confirmar.</p>
                 </div>
-                <div class="phone-mockup featured">
-                    <img src="/assets/machine-details.png" alt="JidouNavi detalle de máquina" class="screenshot">
+                <div class="case" role="group" aria-label="Máquina expendedora: toca un producto y cae">
+                <div class="glass">
+                    <button type="button" class="item"><img class="px" src="/assets/v2/eats.png" alt=""><span>Comida</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/gachapon.png" alt=""><span>Gachapon</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/weird.png" alt=""><span>Raras</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/retro.png" alt=""><span>Retro</span></button>
+                    <button type="button" class="item"><img class="px" src="/assets/v2/local-gems.png" alt=""><span>Gemas Locales</span></button>
+                    <button type="button" class="item" data-any aria-label="?, al azar"><img class="px" src="/assets/v2/bottle-green.png" alt=""><span>?</span></button>
                 </div>
-                <div class="phone-mockup">
-                    <img src="/assets/profile.png" alt="JidouNavi perfil" class="screenshot">
+                <div class="panel">
+                    <div class="led" aria-live="polite" lang="ja">自販機</div>
+                    <div class="coin"></div>
+                    <div class="tray" aria-hidden="true"></div>
+                </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Content (right on desktop) -->
-            <div class="hero-content">
-                <!-- Brand -->
-                <div class="brand">
-                    <img src="/assets/pin.png" alt="JidouNavi" class="brand-icon">
-                    <span class="brand-name">JidouNavi</span>
-                </div>
+        <section class="band map">
+            <div class="wrap">
+                <div class="words"><h2>Caza las más raras</h2><p>Filtra por categoría: Gachapon, Retro, Gemas Locales, Rarezas y más. Encuentra lo insólito que los turistas nunca ven.</p></div>
+                <div class="crop"><div class="phone" style="margin:0 auto"><img fetchpriority="low" decoding="async" src="/assets/v2/es-map.webp" width="600" height="1333" alt="El mapa, con las máquinas cerca de Akihabara"></div></div>
+            </div>
+        </section>
 
-                <!-- Hook -->
-                <h1 class="hero-hook">
-                    Acabas de llegar a Japón y pensaste <em>"¿dónde están las <span class="highlight">máquinas expendedoras</span> raras que vi en TikTok?"</em>
-                </h1>
+        <section class="band check">
+            <div class="wrap">
+                <div class="words"><h2>Registra tu visita y colecciona</h2><p>Acércate a menos de 200 m de una máquina, registra tu visita y gana XP. Desbloquea insignias por tus descubrimientos. Escala en el ranking semanal.</p></div>
+                <div class="crop duo"><div class="phone"><img fetchpriority="low" decoding="async" src="/assets/v2/es-checkin.webp" width="600" height="1333" alt="Una visita recién registrada, con una insignia nueva"></div><div class="phone"><img fetchpriority="low" decoding="async" src="/assets/v2/es-passport.webp" width="600" height="1333" alt="El pasaporte, con las máquinas ya visitadas"></div></div>
+            </div>
+        </section>
 
-                <!-- After phones copy -->
-                <p class="hero-subtext">
-                    Probablemente ya pasaste por 50. Ahora puedes encontrarlas de verdad.
-                </p>
-
-                <!-- CTA Section -->
-                <div id="cta-section" class="cta-section">
-                    <!-- Static fallback; replaced by renderCTA() when JS runs -->
-                    <a href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener">Descarga JidouNavi en Google Play</a>
-                </div>
-
-                <!-- Footer Links -->
-                <p class="maker-note">Hecha con ❤️ en Tokio por Leandro y Matias — dos amigos que sólo querían ver máquinas expendedoras raras.</p>
-                <nav class="footer-links-inline">
-                    <a href="/es/privacy">Privacidad</a>
-                    <a href="/es/terms">Términos</a>
-                    <a href="mailto:jidou.navi@gmail.com">Contacto</a>
-                </nav>
+        <section class="band add">
+            <div class="wrap">
+                <div class="words"><h2>¿Encontraste algo nuevo? Añádelo al mapa</h2><p>Otros usuarios verifican que sigue ahí. Las máquinas desaparecidas se marcan. Los datos se mantienen frescos.</p></div>
+                <div class="crop"><div class="phone" style="margin:0 auto"><img fetchpriority="low" decoding="async" src="/assets/v2/es-add.webp" width="600" height="1333" alt="Colocando una máquina nueva en el mapa"></div></div>
             </div>
         </section>
     </main>
 
-    <!-- Supabase Client -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <footer class="foot">
+        <div class="wrap">
+            <div>
+                <h2>Máquinas reales.<br>Ubicaciones reales.</h2>
+                <a class="store" href="https://play.google.com/store/apps/details?id=com.jidounavi.app" rel="noopener"><img src="/assets/v2/google-play-es.png" width="646" height="192" alt="Disponible en Google Play"></a>
+            </div>
+            <div>
+                <p>Hecha con ❤️ en Tokio por Leandro y Matias. Dos amigos que sólo querían ver máquinas expendedoras raras.</p>
+                <p>Disponible en español e inglés.</p>
+                <nav class="links"><a href="/es/privacy">Privacidad</a><a href="/es/terms">Términos</a><a href="mailto:jidou.navi@gmail.com">Contacto</a></nav>
+            </div>
+        </div>
+    </footer>
 
-    <!-- App Logic -->
-    <script src="/es/script.js"></script>
+    <script src="/home.js"></script>
 </body>
 </html>

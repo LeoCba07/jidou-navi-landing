@@ -6,8 +6,8 @@
    ================================ */
 :root {
     /* Colors - JidouNavi Brand Palette */
-    --color-primary: #FF4B4B;
-    --color-primary-dark: #E63E3E;
+    --color-primary: #BF2F2F;
+    --color-primary-dark: #8F2020;
     --color-secondary: #3C91E6;
     --color-accent: #FFB7CE;
     --color-highlight: #FFD966;
@@ -828,3 +828,10 @@ html, body {
     color: white;
     border-color: var(--color-primary);
 }
+
+/* Legal pages: links that can be told apart from the text, and big enough to tap */
+.legal-content p a, .legal-content li a { text-decoration: underline; text-underline-offset: 3px; }
+.back-link { min-height: 44px; }
+.lang-switcher { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.footer-copyright { color: #B8B8B8; }
+.header { padding-top: 1rem; }
