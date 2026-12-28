@@ -39,7 +39,10 @@ Supabase edge functions in `supabase/functions/`:
 - `send-launch-email` — launch announcement (EN/ES, double-send-proof via `launch_email_sent` flag; already sent)
 - `unsubscribe` — handles unsubscribe links
 
-Deploy with the Supabase CLI (`supabase functions deploy <name>`); the project is already linked.
+The first two are not in use and cannot send any more once `jidou-navi.app` ends (28 January 2027): they send from that domain.
+
+Deploy by pasting the file into the function's Code tab in the Supabase dashboard, or with the CLI if it is signed in to the
+right account.
 
 ## Local Development
 

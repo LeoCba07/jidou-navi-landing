@@ -1,5 +1,9 @@
 # JidouNavi Launch Plan & Site Audit
 
+> **History (July 2026).** The launch is done, the site was rebuilt in December 2026, and `jidou-navi.app` is not renewed.
+> The scripts and the waitlist form described here are gone. For today's site see [README.md](README.md); for the whole
+> project, `docs/STATUS.md` in the app repo.
+
 > **STATUS: LAUNCHED 2026-07-13.** App live on Play open testing (versionCode 16), site
 > flipped to android-live with maker's note, domain canonicalization fixed (apex primary,
 > www 308s to it), legal pages updated (July 2026 dates + Sentry/GA disclosure), launch
