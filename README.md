@@ -1,61 +1,44 @@
-# JidouNavi Landing Page
+# Jidou Navi
 
-Landing page for [JidouNavi](https://jidou-navi.vercel.app) — launched July 2026 with the Android app live on Google Play.
+[English](https://jidou-navi.vercel.app) · [Español](https://jidou-navi.vercel.app/es) · [Google Play](https://play.google.com/store/apps/details?id=com.jidounavi.app) · [Project details](https://leandrotrabucco.me/en/projects/jidou-navi)
 
-## Stack
+Jidou Navi is a community map of vending machines in Japan. People add machines they find, upload photos and check in when they visit. We launched the Android app in July 2026.
 
-- **Frontend:** Plain HTML/CSS/JS (no build step)
-- **Backend:** Supabase (waitlist table + edge functions for emails)
-- **Hosting:** Vercel (auto-deploy on push to `main`)
-- **Domain:** jidou-navi.vercel.app (free; jidou-navi.app expires on 28 January 2027 and is not renewed)
+<p align="center">
+  <img src="assets/v2/en-map.webp" width="21%" alt="Map of vending machines in Japan">
+  <img src="assets/v2/en-add.webp" width="21%" alt="Choosing a location for a new machine">
+  <img src="assets/v2/en-checkin.webp" width="21%" alt="Checking in at a machine">
+  <img src="assets/v2/en-passport.webp" width="21%" alt="Jidou Navi passport">
+</p>
 
-## Structure
+## What’s in this repo
 
-```
-index.html          Home (English)
-es/                 Spanish version (index, privacy, terms, delete-account, unsubscribe)
-home.css, home.js   Look of the two home pages, and the items that drop into the tray
-assets/v2/          Pictures of the home pages (app pictures per language)
-styles.css          Look of the legal pages
-privacy.html        Privacy policy (Play Store requirement)
-terms.html          Terms of service
-delete-account.html Account deletion instructions (Play Store requirement)
-unsubscribe.html    Email unsubscribe page
-404.html            Error page
-supabase/           Migrations + edge functions (welcome, launch, unsubscribe emails)
-LAUNCH_PLAN.md      Launch checklist (complete) + post-launch notes
-```
+This is the bilingual website for the Android app. Both languages use the same CSS and JavaScript, with separate HTML and screenshots for each language.
 
-Good to know:
-- Text changes go into both `index.html` and `es/index.html`.
-- Files in `assets` are cached for a year: give a changed picture a new name.
-- The waitlist form is gone (December 2026): the app is out on Android, iOS is to be decided. `assets/icon.png` stays for the emails.
+| Area | Files |
+| --- | --- |
+| Home | [English](index.html) and [Spanish](es/index.html), [layout](home.css) and [animations](home.js) |
+| App screenshots | [English and Spanish assets](assets/v2/) |
+| Privacy and terms | [Privacy policy](privacy.html), [terms of service](terms.html) and [shared styles](styles.css) |
+| Account and email | [Account deletion](delete-account.html), [unsubscribe page](unsubscribe.html) and [Supabase function](supabase/functions/unsubscribe/) |
+| Spanish pages | [Policies and account help](es/) |
 
-## Emails
+## Run locally
 
-Supabase edge functions in `supabase/functions/`:
+From the repository root, start a static server. There’s no build step.
 
-- `send-welcome-email` — was sent on waitlist signup (no form uses it now)
-- `send-launch-email` — launch announcement (EN/ES, double-send-proof via `launch_email_sent` flag; already sent)
-- `unsubscribe` — handles unsubscribe links
-
-The first two are not in use and cannot send any more once `jidou-navi.app` ends (28 January 2027): they send from that domain.
-
-Deploy by pasting the file into the function's Code tab in the Supabase dashboard, or with the CLI if it is signed in to the
-right account.
-
-## Local Development
-
-Open `index.html` in a browser, or:
-
-```bash
+```sh
 npx serve .
 ```
 
-## Deployment
+Open the local URL printed by the server. Check both `/` and `/es/` when changing the homepage.
 
-Push to `main` → Vercel auto-deploys to https://jidou-navi.vercel.app.
+## Publishing changes
 
-## License
+- Edit both language versions together.
+- Give updated images a new filename and update the references. The site caches assets for a year.
+- Vercel deploys `main` to [jidou-navi.vercel.app](https://jidou-navi.vercel.app).
 
-Private - All rights reserved
+The [launch notes](LAUNCH_PLAN.md#post-launch-maintenance) cover the retired waitlist, email functions and domain change.
+
+All rights reserved.

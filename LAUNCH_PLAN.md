@@ -4,6 +4,16 @@
 > The scripts and the waitlist form described here are gone. For today's site see [README.md](README.md); for the whole
 > project, `docs/STATUS.md` in the app repo.
 
+## Post-launch maintenance
+
+The December 2026 redesign removed the waitlist form. The English and Spanish pages now direct visitors to Google Play. The current production site is [jidou-navi.vercel.app](https://jidou-navi.vercel.app).
+
+- Keep [the unsubscribe function](supabase/functions/unsubscribe/) and `assets/icon.png` available for links in earlier emails.
+- [Welcome emails](supabase/functions/send-welcome-email/) went to waitlist signups. The [launch announcement](supabase/functions/send-launch-email/) went out in English and Spanish and recorded deliveries to avoid duplicates.
+- Both senders used the old domain, `jidou-navi.app`, which expires on January 28, 2027. The sender addresses in the original plan are historical.
+
+## Original launch notes
+
 > **STATUS: LAUNCHED 2026-07-13.** App live on Play open testing (versionCode 16), site
 > flipped to android-live with maker's note, domain canonicalization fixed (apex primary,
 > www 308s to it), legal pages updated (July 2026 dates + Sentry/GA disclosure), launch
